@@ -78,11 +78,13 @@ Utilização de `UPDATE` e `DELETE`, com condições definidas por `WHERE`, para
 
 ### Ordem de execução
 
-1. Criar e selecionar o banco de dados `minimundo_graunobre`.
-2. Executar o arquivo `01_criacao_tabelas.sql`.
-3. Executar o arquivo `02_insercao_dados.sql`.
-4. Executar o arquivo `03_consultas.sql` para visualizar os resultados.
-5. Executar o arquivo `04_atualizacoes_exclusoes.sql` para testar as operações de modificação.
+1. Criar o banco de dados e selecioná-lo para uso, executando:
+CREATE DATABASE IF NOT EXISTS minimundo_graunobre;
+USE minimundo_graunobre;
+2. Executar 01_criacao_tabelas.sql.
+3. Executar 02_insercao_dados.sql.
+4. Executar 03_consultas.sql para visualizar os resultados.
+5. Executar 04_atualizacoes_exclusoes.sql para testar as operações de modificação.
 
 **Atenção:** o último script contém comandos de atualização e exclusão. Recomenda-se executá-lo somente após a criação, inserção e verificação dos dados.
 
