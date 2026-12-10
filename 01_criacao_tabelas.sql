@@ -92,21 +92,17 @@ CREATE TABLE ItemDaCompra (
     FOREIGN KEY (id_produto) REFERENCES produto(id_produto)
 );
 
--- 11. tabela Transferencia
+-- 11. Tabela Transferencia
 CREATE TABLE Transferencia (
-	id_transferencia INT NOT NULL,
+    id_transferencia INT PRIMARY KEY,
     id_loja_origem INT NOT NULL,
     id_loja_destino INT NOT NULL,
     id_funcionario INT NOT NULL,
     data DATE NOT NULL,
-    FOREIGN KEY (id_loja_origem) REFERENCES loja(id_loja),
-    FOREIGN KEY (id_loja_destino) REFERENCES loja(id_loja),
+    FOREIGN KEY (id_loja_origem) REFERENCES Loja(id_loja),
+    FOREIGN KEY (id_loja_destino) REFERENCES Loja(id_loja),
     FOREIGN KEY (id_funcionario) REFERENCES Funcionario(id_funcionario)
 );
-
--- correcao da id_transferencia em chave primaria
-ALTER TABLE transferencia
-ADD PRIMARY KEY (id_transferencia);
 
 -- 12. tabela ItemDaTransferencia
 CREATE TABLE ItemDaTransferencia (
