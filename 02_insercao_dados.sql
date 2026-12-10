@@ -1,13 +1,13 @@
 USE minimundo_graunobre;
 
--- inserção de dados
+-- Inserção de dados
 
 -- 1. Cadastro das quatro lojas
 INSERT INTO loja (id_loja, nome, CNPJ) VALUES
-(1, 'GrauNobre - Centro', '12345678000190'),
-(2, 'GrauNobre - Norte', '12345678000270'),
-(3, 'GrauNobre - Sul', '12345678000350'),
-(4, 'GrauNobre - Leste', '12345678000430');
+(1, 'Grau Nobre - Centro', '12345678000190'),
+(2, 'Grau Nobre - Norte', '12345678000270'),
+(3, 'Grau Nobre - Sul', '12345678000350'),
+(4, 'Grau Nobre - Leste', '12345678000430');
 
 -- 2. Cadastro dos fornecedores
 INSERT INTO fornecedor (id_fornecedor, nome, CNPJ) VALUES
@@ -23,7 +23,7 @@ INSERT INTO Cliente (id_cliente, nome, CPF) VALUES
 (4, 'Pedro Santos', '45678901234'),
 (5, 'Juliana Costa', '56789012345');
 
--- 4. Cadatro dos produtos
+-- 4. Cadastro dos produtos
 INSERT INTO Produto (id_produto, descricao, categoria, preco) VALUES
 (1, 'Armacão RB4383L', 'Armacão', 850.00),
 (2, 'Armacão RX5228', 'Armacão', 620.00),
@@ -34,13 +34,13 @@ INSERT INTO Produto (id_produto, descricao, categoria, preco) VALUES
 (7, 'Lente Antirreflexo', 'Lente', 390.00),
 (8, 'Armacão Esportivo', 'Armacão', 540.00);
 
--- 5. Consulta e conferencia dos registros
+-- Consultas de conferência dos registros
 SELECT * FROM loja;
 SELECT * FROM fornecedor;
 SELECT * FROM Cliente;
 SELECT * FROM Produto;
 
--- 5. Cadastro de funcionarios
+-- 5. Cadastro de funcionários
 
 INSERT INTO funcionario (id_funcionario, id_loja, nome, cargo) VALUES
 (1, 1, 'Roberto Almeida', 'Gerente'),
@@ -48,7 +48,7 @@ INSERT INTO funcionario (id_funcionario, id_loja, nome, cargo) VALUES
 (3, 3, 'Ricardo Mendes', 'Gerente'),
 (4, 4, 'Camila Rocha', 'Vendedora');
 
--- 6. Cadastro dos estoques por Loja
+-- 6. Cadastro dos estoques por loja
 
 INSERT INTO estoque (id_estoque, id_loja, id_produto, quantidade) VALUES
 (1, 1, 1, 15),
@@ -64,7 +64,7 @@ INSERT INTO estoque (id_estoque, id_loja, id_produto, quantidade) VALUES
 (11, 4, 3, 11),
 (12, 4, 8, 7);
 
--- Conferencia de cadastros
+-- Conferência dos cadastros
 
 SELECT * FROM Funcionario;
 SELECT * FROM Estoque;
@@ -85,7 +85,7 @@ INSERT INTO Venda (id_venda, id_loja, id_cliente, id_funcionario, data) VALUES
 (4, 4, 4, 4, '2026-10-13'),
 (5, 1, 5, 1, '2026-10-16');
 
--- Conferencia dos cadastros
+-- Conferência dos cadastros
 
 SELECT * FROM Compra;
 SELECT * FROM Venda;
@@ -114,12 +114,12 @@ INSERT INTO itemdavenda (id_item_venda, id_venda, id_produto, quantidade, preco_
 (7, 5, 4, 1, 780.00),
 (8, 5, 8, 1, 540.00);
 
--- Conferencia dos cadastros
+-- Conferência dos cadastros
 
 SELECT * FROM ItemDaCompra;
 SELECT * FROM ItemDaVenda;
 
--- 11. Cadastro de transferencias entre lojas
+-- 11. Cadastro de transferências entre lojas
 
 INSERT INTO Transferencia (id_transferencia, id_loja_origem, id_loja_destino, id_funcionario, data) VALUES
 (1, 1, 2, 1, '2026-10-18'),
@@ -127,7 +127,7 @@ INSERT INTO Transferencia (id_transferencia, id_loja_origem, id_loja_destino, id
 (3, 4, 2, 4, '2026-10-20'),
 (4, 2, 3, 2, '2026-10-21');
 
--- 12. Cadastro dos itens das transferencias
+-- 12. Cadastro dos itens das transferências
 
 INSERT INTO itemdatransferencia (id_item_transferencia, id_transferencia, id_produto, quantidade) VALUES
 (1, 1, 1, 3),
@@ -139,7 +139,7 @@ INSERT INTO itemdatransferencia (id_item_transferencia, id_transferencia, id_pro
 (7, 4, 6, 3),
 (8, 4, 7, 4);
 
--- Conferencia de cadastros
+-- Conferência de cadastros
 
 SELECT * FROM transferencia;
 SELECT * FROM itemdatransferencia;
