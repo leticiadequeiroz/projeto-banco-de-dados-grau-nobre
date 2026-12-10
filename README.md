@@ -78,8 +78,6 @@ Utilização de `UPDATE` e `DELETE`, com condições definidas por `WHERE`, para
 
 ### Ordem de execução
 
-### Ordem de execução
-
 1. Criar o banco de dados e selecioná-lo para uso, executando os comandos:
 
 ```sql
