@@ -1,6 +1,6 @@
 USE minimundo_graunobre;
 
--- 1. Consulta de vendas com dados dos clientes, lojas e funcionarios
+-- 1. Consulta de vendas com dados dos clientes, lojas e funcionários
 SELECT
 	v.id_venda,
     v.data,
@@ -45,7 +45,7 @@ WHERE co.data >= '2026-10-05'
 ORDER BY co.data DESC
 LIMIT 10;
 
--- 4. Consulta de transferencia entre lojas e produtos movimentados
+-- 4. Consulta de transferências entre lojas e produtos movimentados
 SELECT
 	t.id_transferencia,
     t.data,
